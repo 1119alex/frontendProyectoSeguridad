@@ -19,7 +19,6 @@ export const MfaSetupPage = () => {
     try {
       const response = await mfaApi.setup();
       setQrCode(response.qrCode);
-      setSecret(response.secret);
       setManualKey(response.manualEntryKey);
       setStep('setup');
     } catch (err: any) {
