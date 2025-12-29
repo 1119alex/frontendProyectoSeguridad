@@ -314,7 +314,7 @@ export const PurchasesPage = () => {
                     <label className="block text-sm font-medium mb-1 text-gray-700 dark:text-gray-300">Proveedor</label>
                     <select value={formData.supplierId} onChange={(e) => setFormData({ ...formData, supplierId: e.target.value })} className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-white" required>
                       <option value="">Seleccionar...</option>
-                      {suppliers.map(s => <option key={s.id} value={s.id}>{s.name}</option>)}
+                      {suppliers.map(s => <option key={s.id} value={s.id}>{s.businessName}</option>)}
                     </select>
                   </div>
                   <div>

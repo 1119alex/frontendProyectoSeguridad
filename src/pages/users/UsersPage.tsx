@@ -374,7 +374,7 @@ export function UsersPage() {
                       <ActionButtons
                         onView={() => openDetailModal(user)}
                         onEdit={canUpdate ? () => openEditModal(user) : undefined}
-                        onDelete={canDelete ? () => handleDelete(user.id) : undefined}
+                        onDelete={canDelete ? () => handleDelete(user) : undefined}
                         showView={true}
                         showEdit={canUpdate}
                         showDelete={canDelete}

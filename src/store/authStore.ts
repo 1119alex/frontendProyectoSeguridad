@@ -5,6 +5,7 @@ interface User {
   uuid: string;
   username: string;
   email: string;
+  mfaEnabled?: boolean;
   roles: Array<{
     id: number;
     name: string;

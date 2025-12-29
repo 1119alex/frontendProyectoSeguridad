@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { authApi, type LoginResponse, type MfaRequiredResponse } from '../api/auth';
+import { authApi, type LoginResponse } from '../api/auth';
 import { useAuthStore } from '../store/authStore';
 
 // Validation types

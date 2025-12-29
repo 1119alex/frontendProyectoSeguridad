@@ -7,7 +7,6 @@ export const MfaSetupPage = () => {
   const { user } = useAuthStore();
   const [step, setStep] = useState<'initial' | 'setup' | 'verify' | 'success'>('initial');
   const [qrCode, setQrCode] = useState('');
-  const [secret, setSecret] = useState('');
   const [manualKey, setManualKey] = useState('');
   const [verificationCode, setVerificationCode] = useState('');
   const [loading, setLoading] = useState(false);
